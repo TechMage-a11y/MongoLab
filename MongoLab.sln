@@ -1,0 +1,83 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 18
+VisualStudioVersion = 18.13.12503.80 stable
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{827E0CD3-B72D-47B6-A68D-7590B98EB39B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MongoLab.Core", "src\MongoLab.Core\MongoLab.Core.csproj", "{0474FCF9-111B-48CD-94C6-3868206AF4E7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MongoLab.Data", "src\MongoLab.Data\MongoLab.Data.csproj", "{21890A33-8513-4C2F-9F04-7DAA79806E2C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MongoLab.Desktop", "src\MongoLab.Desktop\MongoLab.Desktop.csproj", "{8592085D-6A8E-4C89-B60B-060FB7EDABC0}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{D51F68C9-7242-45B7-806A-B17065AD591D}"
+	ProjectSection(SolutionItems) = preProject
+		.env = .env
+		docker-compose.yml = docker-compose.yml
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Элементы решения", "Элементы решения", "{3224E24C-1BB7-491D-94FF-7D8151968B1D}"
+	ProjectSection(SolutionItems) = preProject
+		.env.example = .env.example
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|Any CPU = Release|Any CPU
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{0474FCF9-111B-48CD-94C6-3868206AF4E7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0474FCF9-111B-48CD-94C6-3868206AF4E7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0474FCF9-111B-48CD-94C6-3868206AF4E7}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{0474FCF9-111B-48CD-94C6-3868206AF4E7}.Debug|x64.Build.0 = Debug|Any CPU
+		{0474FCF9-111B-48CD-94C6-3868206AF4E7}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{0474FCF9-111B-48CD-94C6-3868206AF4E7}.Debug|x86.Build.0 = Debug|Any CPU
+		{0474FCF9-111B-48CD-94C6-3868206AF4E7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0474FCF9-111B-48CD-94C6-3868206AF4E7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0474FCF9-111B-48CD-94C6-3868206AF4E7}.Release|x64.ActiveCfg = Release|Any CPU
+		{0474FCF9-111B-48CD-94C6-3868206AF4E7}.Release|x64.Build.0 = Release|Any CPU
+		{0474FCF9-111B-48CD-94C6-3868206AF4E7}.Release|x86.ActiveCfg = Release|Any CPU
+		{0474FCF9-111B-48CD-94C6-3868206AF4E7}.Release|x86.Build.0 = Release|Any CPU
+		{21890A33-8513-4C2F-9F04-7DAA79806E2C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{21890A33-8513-4C2F-9F04-7DAA79806E2C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{21890A33-8513-4C2F-9F04-7DAA79806E2C}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{21890A33-8513-4C2F-9F04-7DAA79806E2C}.Debug|x64.Build.0 = Debug|Any CPU
+		{21890A33-8513-4C2F-9F04-7DAA79806E2C}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{21890A33-8513-4C2F-9F04-7DAA79806E2C}.Debug|x86.Build.0 = Debug|Any CPU
+		{21890A33-8513-4C2F-9F04-7DAA79806E2C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{21890A33-8513-4C2F-9F04-7DAA79806E2C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{21890A33-8513-4C2F-9F04-7DAA79806E2C}.Release|x64.ActiveCfg = Release|Any CPU
+		{21890A33-8513-4C2F-9F04-7DAA79806E2C}.Release|x64.Build.0 = Release|Any CPU
+		{21890A33-8513-4C2F-9F04-7DAA79806E2C}.Release|x86.ActiveCfg = Release|Any CPU
+		{21890A33-8513-4C2F-9F04-7DAA79806E2C}.Release|x86.Build.0 = Release|Any CPU
+		{8592085D-6A8E-4C89-B60B-060FB7EDABC0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8592085D-6A8E-4C89-B60B-060FB7EDABC0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8592085D-6A8E-4C89-B60B-060FB7EDABC0}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{8592085D-6A8E-4C89-B60B-060FB7EDABC0}.Debug|x64.Build.0 = Debug|Any CPU
+		{8592085D-6A8E-4C89-B60B-060FB7EDABC0}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{8592085D-6A8E-4C89-B60B-060FB7EDABC0}.Debug|x86.Build.0 = Debug|Any CPU
+		{8592085D-6A8E-4C89-B60B-060FB7EDABC0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8592085D-6A8E-4C89-B60B-060FB7EDABC0}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8592085D-6A8E-4C89-B60B-060FB7EDABC0}.Release|x64.ActiveCfg = Release|Any CPU
+		{8592085D-6A8E-4C89-B60B-060FB7EDABC0}.Release|x64.Build.0 = Release|Any CPU
+		{8592085D-6A8E-4C89-B60B-060FB7EDABC0}.Release|x86.ActiveCfg = Release|Any CPU
+		{8592085D-6A8E-4C89-B60B-060FB7EDABC0}.Release|x86.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{0474FCF9-111B-48CD-94C6-3868206AF4E7} = {827E0CD3-B72D-47B6-A68D-7590B98EB39B}
+		{21890A33-8513-4C2F-9F04-7DAA79806E2C} = {827E0CD3-B72D-47B6-A68D-7590B98EB39B}
+		{8592085D-6A8E-4C89-B60B-060FB7EDABC0} = {827E0CD3-B72D-47B6-A68D-7590B98EB39B}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {90A9D987-46BC-4670-96C1-1F2634F7E56A}
+	EndGlobalSection
+EndGlobal

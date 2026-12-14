@@ -1,0 +1,58 @@
+# .NET build output
+[Bb]in/
+[Oo]bj/
+
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Visual Studio Code
+.vscode/
+
+# Build results
+[Dd]ebug/
+[Rr]elease/
+[xX]64/
+[xX]86/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+*.dll
+*.exe
+*.pdb
+*.cache
+
+# Test results
+[Tt]est[Rr]esult*/
+*.trx
+
+# NuGet
+packages/
+*.nupkg
+*.snupkg
+project.lock.json
+
+# Logs
+logs/
+*.log
+
+# Environment and secrets
+.env
+.env*
+!.env.example
+*.env
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# NCrunch
+*.ncrunch*
+_NCrunch_*/
+
+# JetBrains Rider
+.idea/
+*.sln.iml
